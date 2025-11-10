@@ -1,0 +1,8 @@
+notebook
+rise
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+seaborn
